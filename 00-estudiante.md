@@ -1,6 +1,6 @@
 # Datos del estudiante
 
-- **Apellido y nombre:**
-- **Tecnicatura:** (Higiene y Seguridad / Comercio Exterior / Marketing Digital / Seguros / Administración de Empresas)
-- **Cohorte / turno:**
-- **Fecha:**
+- **Apellido y nombre:Franco Yamila**
+- **Tecnicatura: Comercio Exterior** 
+- **Cohorte / turno:2026/Noche**
+- **Fecha:15/12/2026**
